@@ -1,5 +1,8 @@
 # Manutenção Preditiva — Granularização de Informações
 
+> **Autor:** Carlos Eduardo Azevedo Rodrigues — Nova Andradina–MS. **O que é:** amostra pública de proposta de manutenção preditiva: conectar vibração, notas de manutenção e ERP.
+
+
 **Conectando vibração, notas de manutenção e ERP**
 
 Camada inteligente que transforma notas de manutenção e dados de vibração — que já existem na planta — em informações granulares, acionáveis e integradas ao ERP, criando um ciclo contínuo de previsão, ação e aprendizado sem interromper a operação.
